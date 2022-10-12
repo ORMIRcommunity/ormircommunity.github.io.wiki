@@ -1,7 +1,7 @@
 Welcome to the ormircommunity.github.io wiki!
 
-|Tasks|Priority|Status|
-|-----|--------------|------|
+|Tasks|Priority|Status|Comments|
+|:----|:-------|:-----|:-------|
 |Layout for front page|1|Planned|
 |Content box layout for notebooks and images|1|Planned|
 |New page for current projects|2|Planned|
